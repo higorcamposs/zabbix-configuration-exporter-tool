@@ -1,7 +1,5 @@
 # Zabbix Configuration Exporter Tool
 ---
-> **📢 If you have any considerations, suggestions, or questions, feel free to contact me! I am available to help.**
----
 The `Zabbix Configuration Exporter Tool` is a command-line utility designed to export various configurations from a Zabbix server.
 
 ### How it works
@@ -27,3 +25,9 @@ To run the tool, execute:
 ```bash
 python3 main.py
 ```
+
+### Example export
+
+Run `python3 main.py`, select a host export, choose JSON and set the destination to `./exports`. For a fictional host named `web-lab` with ID `10501`, the expected path is `./exports/10501_web-lab.json`.
+
+[configurationExport.py](configurationExport.py) combines the object ID, sanitized name and selected extension. Check the exported file against the source object before using it in another environment. Keep exports containing environment details out of version control.
